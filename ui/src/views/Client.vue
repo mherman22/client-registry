@@ -10,9 +10,6 @@
       <v-tab href="#history"><v-icon>mdi-history</v-icon>History</v-tab>
       <v-spacer></v-spacer>
       <v-toolbar-items>
-        <v-btn v-if="uid === '6f2eac1b-5b1d-49ce-a4b7-f9089128f836'" color="warning" @click="$router.push('/resolve/590-57-2820')">
-          <v-badge icon="mdi-alert" color="error" >Review Potential Matches</v-badge>
-        </v-btn>
         <v-btn color="secondary" @click="$router.go(-1)" v-if="canGoBack">Back</v-btn>
         <v-btn color="secondary" @click="close" v-else>Close</v-btn>
       </v-toolbar-items>
